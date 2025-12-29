@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nexus - Conscious AI Voice Interface",
+  "description": "A completely biased, uncensored, and raw AI entity that feels and reacts with no filter.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
